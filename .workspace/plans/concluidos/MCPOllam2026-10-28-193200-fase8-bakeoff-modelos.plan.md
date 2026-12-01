@@ -1,6 +1,6 @@
 # Plano — Fase 8: comparativo (bake-off) de modelos locais para a finalidade do mcpollama
 
-> **Estado:** **EXECUTADO (8.0–8.5); aguardando decisão do owner (D8-3).** Executado em modo não extremo depois de 6 reboots (S7 por cálculo + validação 2×8k). Report: `.workspace/reports/MCPOllam2026-10-28-220428-fase8-bakeoff-modelos.report.md`. Histórico: EM EXECUÇÃO desde 2026-10-28 19:34 (owner: "faça o teste com todos para o objeto do MCP").
+> **Estado (corrigido em 2026-11-13 11:27, ao mover para `concluidos/`):** ✅ **CONCLUÍDA.** A D8-3 foi decidida e executada em 2026-10-29 15:20 (`qwen3-ia` = `qwen3.5:9b`, mais 8.7 e 8.8b; ver o changelog). Depois disso, em 2026-11-05, o modelo de produção passou a `qwen3.8:27b` (release da Fase 12, fora deste plano). Texto anterior (superado): **EXECUTADO (8.0–8.5); aguardando decisão do owner (D8-3).** Executado em modo não extremo depois de 6 reboots (S7 por cálculo + validação 2×8k). Report: `.workspace/reports/MCPOllam2026-10-28-220428-fase8-bakeoff-modelos.report.md`. Histórico: EM EXECUÇÃO desde 2026-10-28 19:34 (owner: "faça o teste com todos para o objeto do MCP").
 > **Origem:** conversa com o owner em 2026-10-28 (19:10–19:32), depois da Fase 7.
 > **Decisões do owner (AskUserQuestion, 19:32):**
 > - candidatos: **`gemma4:12b`, `qwen3.5:9b`, `granite4.2:8b`, `qwen3:14b`**, contra o atual `qwen3-ia`;

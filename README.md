@@ -453,11 +453,11 @@ cliente é livre, há um único administrador compartilhado e a LAN inteira pode
 | [NOTICE.md](NOTICE.md) | aviso de uso proprietário e componentes de terceiros |
 | [deploy/servidor-ia/](deploy/servidor-ia/README.md) | cópias dos arquivos do servidor de IA (Ollama, powercap, nginx, cloudflared), coletadas em 2026-10-30 |
 | [Plano de implementação (Fases 0 a 6)](.workspace/plans/MCPOllam2026-10-23-150845-mcpollama-implementacao.plan.md) | decisões e changelog das fases iniciais |
-| [Plano da Fase 7 (extração de documentos)](.workspace/plans/MCPOllam2026-10-28-132000-extracao-docx-pdf-pptx.brief.md) | brief de `.docx`, `.pdf` e `.pptx` |
-| [Plano da Fase 8 (bake-off)](.workspace/plans/MCPOllam2026-10-28-193200-fase8-bakeoff-modelos.plan.md) | escolha do modelo |
-| [Plano da Fase 9 (fila e monitor)](.workspace/plans/MCPOllam2026-10-28-223938-fase9-fila-monitor.plan.md) | decisões D9-* e changelog |
+| [Plano da Fase 7 (extração de documentos)](.workspace/plans/concluidos/MCPOllam2026-10-28-132000-extracao-docx-pdf-pptx.brief.plan.md) | brief de `.docx`, `.pdf` e `.pptx` |
+| [Plano da Fase 8 (bake-off)](.workspace/plans/concluidos/MCPOllam2026-10-28-193200-fase8-bakeoff-modelos.plan.md) | escolha do modelo |
+| [Plano da Fase 9 (fila e monitor)](.workspace/plans/concluidos/MCPOllam2026-10-28-223938-fase9-fila-monitor.plan.md) | decisões D9-* e changelog |
 | [Plano da Fase 10 (pool)](.workspace/plans/congelados/MCPOllam2026-10-30-144800-fase10-faixa-cpu-pool.plan.md) | congelado em 2026-10-30 |
-| [Plano do brief de referências](.workspace/plans/MCPOllam2026-10-23-153853-brief-referencias.plan.md) | ondas B0 a B7 |
+| [Plano do brief de referências](.workspace/plans/concluidos/MCPOllam2026-10-23-153853-brief-referencias.plan.md) | ondas B0 a B7 |
 
 Reports principais (em [`.workspace/reports/`](.workspace/reports/)):
 

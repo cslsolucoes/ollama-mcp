@@ -263,7 +263,7 @@ TOOLS.md                    catálogo das tools, gerado por src/cmd/dumptools (n
   e `keep_alive`/`num_ctx`/`num_gpu` do cliente são ignorados. Instalador, scripts e configs do nginx/unit:
   `deploy/gateway/` (`Instalar-Gateway.ps1`); manual de operação: `docs/MANUAL-GATEWAY.md`; guia de instalação do
   zero: `docs/INSTALACAO.md`. Plano da Fase 9:
-  `.workspace/plans/MCPOllam2026-10-28-223938-fase9-fila-monitor.plan.md`. Mudanças em
+  `.workspace/plans/concluidos/MCPOllam2026-10-28-223938-fase9-fila-monitor.plan.md`. Mudanças em
   `src/gateway/` exigem rodar de novo os testes de ataque de
   `.workspace/reports/MCPOllam2026-10-28-235633-revisao-adversarial-fase9.testes/` e, para o pool, os de
   `.workspace/reports/MCPOllam2026-10-30-190200-revisao-adversarial-10-5-pool.testes/`.
@@ -293,7 +293,7 @@ Ordem de consulta: **brief → referências locais → web**. O brief é a sínt
 | Artefato | Conteúdo |
 | --- | --- |
 | `referencias/Brief_Referencias/` | brief detalhado de todas as referências: uma pasta por referência (10 Arquitetura · 20 Tools · 30 Config/Segurança · 40 Código · 50 Testes/Build · 80 Lições), `60-Requisitos` (`MCPO-REQ-<AREA>-nnn`), `61-Matriz_Cobertura`, `Comparativo`, `70-Revisao` e a validação empírica do servidor |
-| `.workspace/plans/MCPOllam*-brief-referencias.plan.md` | plano do brief (ondas B0–B7, estado, changelog) |
+| `.workspace/plans/concluidos/MCPOllam*-brief-referencias.plan.md` | plano do brief (ondas B0–B7, estado, changelog) |
 | `.workspace/plans/MCPOllam*-mcpollama-implementacao.plan.md` | plano de implementação (Fases 0–6, pendências P-n) |
 | `E:\GestorERP\.workspace\referencias\` | **molde** de método do brief (ex.: `Financeiro-ESoft/00-CONVENCOES.md`, `70-Revisao.md`) |
 
@@ -347,3 +347,27 @@ Exceções:
 - typo isolado quando o usuário fornece o texto exato;
 - conteúdo exato fornecido pelo usuário;
 - scaffold via skill com fluxo próprio de confirmação.
+
+## Pack de skills (`.cursor/skills`, espelhado em `.claude/skills`)
+
+- As skills do pack **podem não aparecer** na lista de skills da sessão do Claude Code (visto em 26/11/2026).
+  Antes de criar ou alterar documentação, scripts, planos ou reports, **procurar no pack** a skill que cobre a
+  tarefa (`Grep` pelo assunto em `.cursor/skills/*/SKILL.md`) e seguir o método dela; só improvisar se nenhuma cobrir.
+- `.claude/` tem só `settings.json` e `settings.local.json` como arquivos reais; o resto são links para `../.cursor/*`,
+  recriados pela tarefa "Mirror Bootstrap: Auto Start" do `.vscode/tasks.json` quando o Cursor abre a pasta
+  (ou à mão: `python .cursor/scripts/bootstrap_autostart_mirrors.py`). Se `.claude/skills` estiver vazio, é isso que falta.
+- Se uma skill ou rule citada abaixo não existir neste `.cursor/`, consultar a fonte do pack:
+  `E:\Dropbox\Claiton Linhares\CSL\SkillsORM\.cursor\`.
+- Mapa das que confundem:
+
+| Tarefa | Onde está o método |
+|---|---|
+| Changelog **dentro de cada arquivo** alterado | skill `documentation-general_rules`, seção "Changelog em ficheiros .md (portátil)": no fim do arquivo, `---` + `**Changelog (este arquivo):**` + `- X.Y.Z (DD/MM/AAAA): descrição.`, mais nova primeiro |
+| Changelog **central** da documentação | skill `documentation-versioning-changelog` → `Documentation/Versionamento/CHANGELOG.md` |
+| Versão dentro do arquivo em `Documentation/**` | rule `documentation-file-versioning` (`FileVersion` ou `**Versão**`, SemVer) |
+| Planos e reports | rule `workspace-plans-persist` → `.workspace/plans/*.plan.md` e `.workspace/reports/*.report.md` |
+
+---
+
+**Changelog (este arquivo):**
+- 1.1.0 (26/11/2026): Seção "Pack de skills" acrescentada (versões anteriores sem registro neste arquivo).

@@ -239,7 +239,7 @@ TOOLS.md                    catálogo das tools, gerado por src/cmd/dumptools (n
   e `keep_alive`/`num_ctx`/`num_gpu` do cliente são ignorados. Instalador, scripts e configs do nginx/unit:
   `deploy/gateway/` (`Instalar-Gateway.ps1`); manual de operação: `docs/MANUAL-GATEWAY.md`; guia de instalação do
   zero: `docs/INSTALACAO.md`. Plano da Fase 9:
-  `.workspace/plans/MCPOllam2026-10-28-223938-fase9-fila-monitor.plan.md`. Mudanças em
+  `.workspace/plans/concluidos/MCPOllam2026-10-28-223938-fase9-fila-monitor.plan.md`. Mudanças em
   `src/gateway/` exigem rodar de novo os testes de ataque de
   `.workspace/reports/MCPOllam2026-10-28-235633-revisao-adversarial-fase9.testes/` e, para o pool, os de
   `.workspace/reports/MCPOllam2026-10-30-190200-revisao-adversarial-10-5-pool.testes/`.
@@ -269,7 +269,7 @@ Ordem de consulta: **brief → referências locais → web**. O brief é a sínt
 | Artefato | Conteúdo |
 | --- | --- |
 | `referencias/Brief_Referencias/` | brief detalhado de todas as referências: uma pasta por referência (10 Arquitetura · 20 Tools · 30 Config/Segurança · 40 Código · 50 Testes/Build · 80 Lições), `60-Requisitos` (`MCPO-REQ-<AREA>-nnn`), `61-Matriz_Cobertura`, `Comparativo`, `70-Revisao` e a validação empírica do servidor |
-| `.workspace/plans/MCPOllam*-brief-referencias.plan.md` | plano do brief (ondas B0–B7, estado, changelog) |
+| `.workspace/plans/concluidos/MCPOllam*-brief-referencias.plan.md` | plano do brief (ondas B0–B7, estado, changelog) |
 | `.workspace/plans/MCPOllam*-mcpollama-implementacao.plan.md` | plano de implementação (Fases 0–6, pendências P-n) |
 | `E:\GestorERP\.workspace\referencias\` | **molde** de método do brief (ex.: `Financeiro-ESoft/00-CONVENCOES.md`, `70-Revisao.md`) |
 
